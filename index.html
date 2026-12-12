@@ -1381,7 +1381,7 @@ const chRest = new Chart(document.getElementById('c7'), {
   options:{ responsive:true, maintainAspectRatio:false,
     layout:{padding:{top:28,right:42,left:28}},
     scales:{
-      y:{ min:0, max:70, ticks:{callback:v=>v+'%', font:{weight:'600',size:11}, color:'#3D4460'}, grid:{color:'rgba(255,255,255,.6)'}, border:{display:false} },
+      y:{ min:0, max:100, ticks:{callback:v=>v+'%', font:{weight:'600',size:11}, color:'#3D4460'}, grid:{color:'rgba(255,255,255,.6)'}, border:{display:false} },
       x:{ ticks:{font:{weight:'700',size:11}, color:'#121C4B'}, grid:{display:false} }
     },
     plugins:{ legend:{ position:'bottom', labels:{ font:{weight:'600',size:11}, boxWidth:12, boxHeight:12 } },
@@ -1391,7 +1391,7 @@ const chRest = new Chart(document.getElementById('c7'), {
   plugins:[ bandPlugin([
     {from:0, to:10, color:'rgba(7,149,88,.07)'},
     {from:10, to:15, color:'rgba(250,185,50,.09)'},
-    {from:15, to:70, color:'rgba(133,32,12,.06)'}
+    {from:15, to:100, color:'rgba(133,32,12,.06)'}
   ]),
   thresholdLines([
     {v:10, color:'#079558', label:'Bom <10%', pos:'below'},
